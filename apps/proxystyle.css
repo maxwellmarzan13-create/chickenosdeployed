@@ -1,0 +1,169 @@
+  body {
+            background-color: #000000;
+            font-family: 'Courier New', monospace;
+            overflow-x: hidden;
+            color: #ffff00;
+            line-height: 1.6;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+    .mainbrowser {
+     padding-bottom: -40px;
+     padding-top: 0px;
+    }
+
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+    
+        ::-webkit-scrollbar-track {
+            background: #2a2a2a;
+            border-radius: 10px;
+        }
+    
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(45deg, #555, #888);
+            border-radius: 10px;
+            transition: background 0.3s, transform 0.3s;
+        }
+    
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(45deg, #888, #aaa);
+            transform: scale(1.1);
+        }
+    
+
+      
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            25% { background-position: 100% 50%; }
+            50% { background-position: 0% 50%; }
+            75% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    
+        @keyframes borderGrow {
+            0% {
+                border: 3px transparent solid;
+                transform: scale(1);
+            }
+            50% {
+                border: 3px white solid;
+                transform: scale(1.05);
+            }
+            100% {
+                border: 3px white solid;
+                transform: scale(1);
+            }
+        }
+    
+       
+    
+        
+    
+        .tab {
+            color: #ecf0f1; 
+            border: 2px solid #ecf0f1; 
+            border-radius: 25px;
+            box-sizing: border-box; 
+            width: calc(100% + 20px); 
+            height: calc(100% + 20px); 
+            padding: 10px; 
+            font-size: 20px;
+             font-family: 'Press Start 2P', sans-serif;
+            position: relative; 
+            overflow: hidden; 
+            background: #1c1c1c; 
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8); 
+        }
+
+        .tab:not(:disabled):hover { 
+            color: #B59410; 
+            transform: translateY(-4px);
+            box-shadow: 0 8px 9px rgba(255, 255, 255, 0.5); 
+            background: #2a2a2a; 
+        }
+
+        
+
+        .tabs {
+            display: flex;
+            justify-content: center; 
+            align-items: center; 
+            gap: 15px; 
+        }
+    
+        .url-bar { 
+            flex-grow: 1; 
+            padding: 8px; 
+            border-radius: 5px; 
+            border: none; 
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+        }
+    
+        .url-bar:focus {
+            box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+            outline: none;
+        }
+    
+       
+    
+        .content-frame { 
+            width: 100%; 
+            height: calc(100vh - 60px); 
+            border: none; 
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+    
+        .content-frame:hover {
+            transform: scale(1.01);
+        }
+    
+        .loader { 
+            position: fixed; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            z-index: 1000; 
+            animation: spin 1s linear infinite; 
+        }
+    
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    
+        .fancy-border {
+            border: 5px solid transparent;
+            border-image: linear-gradient(45deg, #ff0080, #ff8c00, #00ff8c, #00bfff, #8000ff);
+            border-image-slice: 1;
+            transition: border 0.5s;
+        }
+    
+        .fancy-border:hover {
+            border-width: 10px;
+        }
+    
+        .shadow-effect {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+            transition: box-shadow 0.3s;
+        }
+    
+        .shadow-effect:hover {
+            box-shadow: 0 8px 40px rgba(0, 0, 0, 0.7);
+        }
+    

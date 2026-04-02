@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loading...</title>
+   
+</head>
+<body>
+    <script>
+        fetch('https://raw.githubusercontent.com/op-max/EaglercraftX-1.8.9/refs/heads/main/EaglercraftX_1.8_Offline_en_US.html')
+            .then(response => response.text())
+            .then(html => {
+                document.open();
+                document.write(html);
+                document.close();
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                document.body.innerHTML = '<h1>Failed To load/h1>';
+            });
+    </script>
+</body>
+</html>
